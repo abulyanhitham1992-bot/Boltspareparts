@@ -1,0 +1,3 @@
+[functions.sap-integration]
+verify_jwt = false
+entrypoint = "./functions/sap-integration/index.ts"
